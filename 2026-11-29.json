@@ -1,0 +1,790 @@
+{
+  "date": "2026-11-29",
+  "date_label": "Sunday 29 November 2026",
+  "published_at": "2026-11-29T08:00:00+02:00",
+  "your_games": [
+    {
+      "title": "🐉 RuneScape: Dragonwilds' Luminance update brings elves and a Prayer skill on 8 December",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Switch 2",
+        "Survival"
+      ],
+      "body": "Jagex's new trailer tours the world ahead of the 8 December update, which follows the fall of Kuldra and sets up the Blood Crystal Saga story arriving in 2027. Luminance introduces elves with elven-themed customisation options and a new Prayer skill to master. It lands on the heels of this week's patch adding Earth Magic, Killer Gentoo Penguin hunting and new fishing quests, with a PC test server on the way.",
+      "links": [
+        {
+          "label": "TheSixthAxis",
+          "url": "https://www.thesixthaxis.com/2026/11/28/runescape-dragonwilds-luminance-trailer-explores-its-expanding-world/"
+        },
+        {
+          "label": "Massively Overpowered",
+          "url": "https://massivelyop.com/2026/11/27/runescape-dragonwilds-patches-in-earth-magic-along-with-new-quests-and-new-deadly-penguins/"
+        }
+      ]
+    },
+    {
+      "title": "🦑 Subnautica 2's Tar Trek update arrives on 1 December with its scariest Leviathan yet",
+      "tags": [
+        "PC",
+        "Survival"
+      ],
+      "body": "Unknown Worlds' next early access update adds the dark Tar Delta region, home of the giant kraken-like Collector Leviathan, which creative director Anthony Gallegos calls \"definitely our scariest Leviathan\". You'll get around in the new frog chassis, the team's answer to calls for the Prawn Suit's return, though it has no drill arm or grapple hook for now. Gallegos says it's \"a lot more content than we typically would roll out\" in smaller releases.",
+      "links": [
+        {
+          "label": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more"
+        }
+      ]
+    },
+    {
+      "title": "🌌 No Man's Sky's switch to Sony's QSSR upscaling on PS5 is \"night and day\", says Hello Games",
+      "tags": [
+        "PS5",
+        "Survival"
+      ],
+      "body": "Engine programmer Martin Griffiths says replacing the game's older FSR-based upscaling with Quick Spectral Super Resolution gives \"a substantial boost in image quality\". QSSR brings AI-guided upscaling to the standard PS5, built on the same foundation as the PS5 Pro's PSSR, and Sean Murray says to look for it in the next few weeks.",
+      "links": [
+        {
+          "label": "Eurogamer",
+          "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games"
+        }
+      ]
+    },
+    {
+      "title": "🗡️ The Eminence in Shadow: Phantom Echoes hits Switch 2 on 13 May 2027",
+      "tags": [
+        "Switch 2"
+      ],
+      "body": "NIS America, Aiming and Team Caravan have dated the roguelite action spin-off of the hit anime, first announced in September, and released a new trailer. The story opens with Alpha finding Shadow alongside a bloodied, beaten Delta.",
+      "links": [
+        {
+          "label": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/the-eminence-in-shadow-phantom-echoes-receives-nintendo-switch-2-release-date-new-trailer/"
+        },
+        {
+          "label": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027"
+        }
+      ]
+    },
+    {
+      "title": "🎭 Ubisoft says Rayman 2 and Rayman 3 could \"someday benefit from a remaster, remake\"",
+      "tags": [
+        "Switch 2",
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
+      "body": "Rayman Legends Retold creative director Loïc Gounon told Nintendo Everything that nothing is planned yet, but the team will watch fan reaction to Retold, out on 3 December, and is also keen to make a brand-new Rayman game.",
+      "links": [
+        {
+          "label": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/rayman-2-rayman-3-remake-remaster-ubisoft/"
+        }
+      ]
+    },
+    {
+      "title": "🏆 One player has already 100% completed GTA 6 to unlock its Mythic achievement",
+      "tags": [
+        "PS5",
+        "Xbox"
+      ],
+      "body": "Nine days after launch, Mr_Dishyy unlocked \"A Long Road\" on Xbox, which needs the full story, every side mission, gang operation, bank job and collectible, plus 300 stunt jumps. Nobody appears to have the matching PS5 Platinum yet. Separately, Rockstar's animation director Mike Jones says making Jason and Lucia handle doors and phones with full hands \"took months\".",
+      "links": [
+        {
+          "label": "Insider Gaming",
+          "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/"
+        },
+        {
+          "label": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/"
+        }
+      ]
+    },
+    {
+      "title": "👽 Alien Isolation 2's xenomorph still can't be killed",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
+      "body": "Art director Ana Sopikova told IGN the alien is \"very smart and adaptive\" and \"there is no escape, you can't kill it\", keeping the stalker-horror core even as the sequel heads outdoors.",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
+        }
+      ]
+    },
+    {
+      "title": "🛹 Skate drops seasons, passes and in-game currency for faster updates",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
+      "body": "Full Circle says the still-in-early-access skater will roll out fresh content faster instead, \"even if it's not totally finished yet\", with Season 5 the last of its kind.",
+      "links": [
+        {
+          "label": "Kotaku",
+          "url": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580"
+        }
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "title": "ArcheAge Chronicles studio XL Games plans major layoffs and says closure is possible",
+      "tags": [
+        "Industry"
+      ],
+      "body": "CEO Choi Kwan-ho told staff the company will seek voluntary redundancies before compulsory layoffs, after the open-world RPG launched on 3 November to complaints about bugs and polish and sales fell far short. According to Korean outlet MTN, it cost around 100 billion won (about £57 million) and sold roughly 100,000 copies in 10 days. A December update will try to turn things around.",
+      "links": [
+        {
+          "label": "Eurogamer",
+          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure"
+        }
+      ]
+    },
+    {
+      "title": "GTA 6 demand makes PS5s hard to find at retail price ahead of Christmas",
+      "tags": [
+        "Industry",
+        "PS5"
+      ],
+      "body": "PS5 Pro stock was already thin in the US, with resellers asking up to $1,900, and Germany's MediaMarkt-Saturn says GTA 6 has added to already high demand, with limited extra stock due in December. Memory chip pressure from AI firms isn't helping, and Xbox consoles are affected too.",
+      "links": [
+        {
+          "label": "DualShockers",
+          "url": "https://www.dualshockers.com/retailers-can-t-keep-up-with-ps5-demand-following-gta-6-s-launch/"
+        }
+      ]
+    },
+    {
+      "title": "Build a Rocket Boy takes alleged MindsEye \"saboteurs\" to the High Court",
+      "tags": [
+        "Industry"
+      ],
+      "body": "With the studio in administration and £61.7 million in debt, proceedings listing influencer agency Ritual Network \"and others\" as defendants were heard on 26 and 27 November. YouTuber Cyberboi confirmed he is being pursued.",
+      "links": [
+        {
+          "label": "Insider Gaming",
+          "url": "https://insider-gaming.com/build-a-rocket-boy-takes-sabotuers-to-court/"
+        }
+      ]
+    },
+    {
+      "title": "BioWare veteran Mark Darrah says EA \"always wanted everything to be a live service\"",
+      "tags": [
+        "Industry",
+        "RPG"
+      ],
+      "body": "Darrah says that when EA bought BioWare, it looked to Edmonton staff as if EA really wanted Star Wars: The Old Republic and Pandemic, with BioWare Edmonton \"as a side effect\".",
+      "links": [
+        {
+          "label": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought"
+        }
+      ]
+    },
+    {
+      "title": "Leaked footage shows EA Vancouver's cancelled open-world Star Wars game, Orca",
+      "tags": [
+        "Industry"
+      ],
+      "body": "The three-minute concept clip shows grey-box third-person cover shooting. Orca reused assets from Visceral's cancelled Ragtag before EA axed it for a smaller game, which was also cancelled.",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+        }
+      ]
+    },
+    {
+      "title": "Team Ninja uses AI for QA but says games \"must be done by humans\"",
+      "tags": [
+        "Industry"
+      ],
+      "body": "Producer Kohei Shibata says the Nioh studio uses AI in QA and verification to streamline workflows, but \"using AI itself should never become the goal\".",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/"
+        }
+      ]
+    },
+    {
+      "title": "Captain Price will \"probably\" appear in the Call of Duty movie",
+      "tags": [
+        "Industry"
+      ],
+      "body": "Director Peter Berg told Variety the film is based on the Modern Warfare universe and casting is under way. It's due on 30 June 2028.",
+      "links": [
+        {
+          "label": "Eurogamer",
+          "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg"
+        }
+      ]
+    }
+  ],
+  "releases_link": "https://www.pushsquare.com/guides/new-ps5-games-release-dates-in-2026",
+  "releases": [
+    {
+      "date": "29 Nov",
+      "title": "The Wolf Among Us Remastered",
+      "note": "Delayed Switch version arrives on the eShop",
+      "tags": [
+        "Switch"
+      ]
+    },
+    {
+      "date": "29 Nov",
+      "title": "eShop Black Friday sale",
+      "note": "Most deals end",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "30 Nov",
+      "title": "Pokémon GO: Twilight Wishes",
+      "note": "Final event of the season ends",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "30 Nov",
+      "title": "Game Pass departures",
+      "note": "Banishers and Aliens: Dark Descent leave",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "30 Nov",
+      "title": "Steam Awards nominations",
+      "note": "Close; voting opens 17 Dec",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Subnautica 2: Tar Trek",
+      "note": "Tar Delta and frog chassis",
+      "tags": [
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Skate Season 5 ends",
+      "note": "Last season before regular updates",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Minecraft Dungeons II: The Humblers Awaken",
+      "note": "First paid DLC plus free update",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Dune: Awakening: Blood and Ice",
+      "note": "Free expansion",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Gears of War: E-Day Season 2",
+      "note": "Legacy",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Hela: Of Mice & Magic",
+      "note": "Day one on Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "The Outlast Trials",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Pokémon GO: Daydream Destinations",
+      "note": "New season begins",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Diablo 4: Season of Tyrael's Gambit",
+      "note": "Season 16 begins",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "PS Plus Essential December games",
+      "note": "THPS 3 + 4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "The Outer Worlds 2: Side Effects Guaranteed",
+      "note": "First expansion",
+      "tags": [
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon Champions balance update",
+      "note": "Move and ability changes",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon TCG Pocket Limited Battles",
+      "note": "Event ends",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Xenoblade Chronicles 3",
+      "note": "Switch 2 Edition",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "note": "Monster-raising RPG, demo out now",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Aeterna Lucis",
+      "note": "Aeterna Noctis sequel",
+      "tags": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Rayman Legends Retold",
+      "note": "Aims for 60fps on Switch 2",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Freestyle Football 2",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Monster Hunter Wilds",
+      "note": "Switch 2 version",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "5 Dec",
+      "title": "Switch 2 Mario Kart World bundle deal",
+      "note": "$50 off ends",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Mouse Work",
+      "note": "Nitrome party game",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Coral Island",
+      "note": "Switch 2 version plus 1.4 update",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Marathon: Symbiosis",
+      "note": "PvE and deathmatch modes",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Pokémon Champions × Pokémon GO",
+      "note": "Collab runs until 18 Dec",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "RuneScape: Dragonwilds Luminance",
+      "note": "Elves and a Prayer skill",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Switch 2",
+        "Survival"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Pokémon Pokopia: Dazzling Decorations",
+      "note": "Expansion Pass Part 2",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Warframe: Tau",
+      "note": "Second solar system",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Professor Layton and the New World of Steam",
+      "note": "PS5 pre-orders open",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "The Game Awards 2026",
+      "note": "Fan voting closes 9 Dec",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "8BitDo GC Bluetooth Gamepad",
+      "note": "GameCube-style pad",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "11 Dec",
+      "title": "Hollow Knight: Silksong: Sea of Sorrow",
+      "note": "Free expansion",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Switch",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "14 Dec",
+      "title": "Nubby's Number Factory",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "note": "Free upgrade for owners",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "PS Plus Extra departures",
+      "note": "Granblue Fantasy: Relink and Somerville leave",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Nioh 3: Bloody Insurrection",
+      "note": "Second DLC",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "24 Dec",
+      "title": "Hitman: The Mutiny",
+      "note": "Free Lenny Kravitz Elusive Target ends",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "HARK THE GHOUL",
+      "note": "Dungeon crawler",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Metroid Ravenous",
+      "note": "New 2D Metroid",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Nioh 3 Complete Edition",
+      "note": "Adds Xbox Series X|S",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "PS5 Prism Collection",
+      "note": "See-through DualSense",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "Romancing SaGa 3: Destinies United",
+      "note": "Moved up from 16 Feb",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "7 Apr 2027",
+      "title": "Exodus",
+      "note": "PC specs revealed",
+      "tags": [
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "12 Feb 2027",
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "note": "Multiplat incl Switch 2",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "Early 2027",
+      "title": "Star Wars: Galactic Racer Free Play",
+      "note": "Adds split-screen",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "May 2027",
+      "title": "Guild Saga: Vanished Worlds",
+      "note": "Tactical RPG",
+      "tags": [
+        "PS5",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2027",
+      "title": "Pokémon Winds / Waves",
+      "note": "Crucial Switch 2 release, per Nintendo",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "2 Apr 2027",
+      "title": "Sea of Stars: Sunset Edition",
+      "note": "Switch 2 physical, all DLC",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "8 Apr 2027",
+      "title": "Final Fantasy VII Revelation",
+      "note": "Switch 2 day-one among others",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "20 May 2027",
+      "title": "God of War Laufey",
+      "note": "Delayed from 16 Feb",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "13 May 2027",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "note": "Roguelite spin-off",
+      "tags": [
+        "Switch 2"
+      ]
+    }
+  ],
+  "x_post": {
+    "template": "haul",
+    "data": {
+      "title": "Sunday's haul",
+      "items": [
+        {
+          "emoji": "🐉",
+          "text": "Dragonwilds elves arrive 8 Dec"
+        },
+        {
+          "emoji": "🦑",
+          "text": "Subnautica 2 update hits 1 Dec"
+        },
+        {
+          "emoji": "🌌",
+          "text": "No Man's Sky sharpens on PS5"
+        },
+        {
+          "emoji": "🛒",
+          "text": "GTA 6 squeezes PS5 stock"
+        },
+        {
+          "emoji": "📉",
+          "text": "ArcheAge studio faces closure"
+        }
+      ],
+      "date": "2026-11-29"
+    },
+    "text": "Sunday's haul:\n\n🐉 Dragonwilds elves arrive 8 Dec\n🦑 Subnautica 2 update hits 1 Dec\n🌌 No Man's Sky sharpens on PS5\n🛒 GTA 6 squeezes PS5 stock\n📉 ArcheAge studio faces closure\n\nFull roundup 👇\nhttps://loot-gaming-roundup.vercel.app/2026-11-29",
+    "image": "/x/2026-11-29.png",
+    "time": "08:30"
+  },
+  "views_snapshot": {
+    "window_start": "2026-11-29T08:00:00+02:00",
+    "window_end": "2026-11-29T06:58:12.029300+02:00",
+    "fetched_at": "2026-11-29T06:58:14.138857+02:00",
+    "total_unique_visitors": 0,
+    "series": []
+  }
+}
