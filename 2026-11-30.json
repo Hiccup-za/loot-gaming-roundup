@@ -1,0 +1,765 @@
+{
+  "date": "2026-11-30",
+  "date_label": "Monday 30 November 2026",
+  "published_at": "2026-11-30T08:00:00+02:00",
+  "your_games": [
+    {
+      "title": "🔐 Jagex confirms a RuneScape data breach and urges every player to change their password",
+      "tags": [
+        "PC",
+        "Mobile",
+        "RPG"
+      ],
+      "body": "RuneScape and Old School RuneScape went offline on Saturday after Jagex detected unauthorised access to some of its systems. Email addresses, hashed passwords and authenticator token information may have been accessed, though Jagex says no game information or payment details were exposed. All authenticator tokens have been reset, so your next login code arrives by email, and you'll need to set your authenticator app up again. Change any reused passwords too, watch for phishing, and expect news of a \"Make Good\" for lost time later this week.",
+      "links": [
+        {
+          "label": "RuneScape",
+          "url": "https://secure.runescape.com/m=news/november-28-downtime"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        }
+      ]
+    },
+    {
+      "title": "🏜️ Todd Howard says The Elder Scrolls 6: Sentinel is \"where we planned to be\"",
+      "tags": [
+        "RPG"
+      ],
+      "body": "Speaking to The Washington Post, Howard said the game is Bethesda Game Studios' main focus, with most of the studio on it: \"We are creating a lot of it at a really good clip, playing the game every day.\" He confirmed the team has known \"for a very, very, very long time\" that it's set in Hammerfell, but still gave no release window or platforms.",
+      "links": [
+        {
+          "label": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/"
+        },
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+        }
+      ]
+    },
+    {
+      "title": "⚔️ RuneScape's 2 December update retires DailyScape and nerfs pickpocketing XP",
+      "tags": [
+        "PC",
+        "Mobile",
+        "RPG"
+      ],
+      "body": "Jagex's latest preview says the Adventure Guide replaces DailyScape, early quests get extra rewards, and you'll be able to craft some early ranged and magic armour sets. The UI overhaul makes Classic UI the default for new players and adds more action bars, alongside lighting and texture updates to Kandarin and a refreshed website.",
+      "links": [
+        {
+          "label": "RuneScape",
+          "url": "https://secure.runescape.com/m=news/return-to-runescape-december-2nd-preview-round-up-3"
+        },
+        {
+          "label": "Massively Overpowered",
+          "url": "https://massivelyop.com/2026/11/29/runescape-elaborates-on-december-2s-updates-to-pickpocketing-crafting-and-ui/"
+        }
+      ]
+    },
+    {
+      "title": "🌴 Pokémon GO's Tropical Paradise event brings Pyukumuku's debut from 1 December",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ],
+      "body": "The week-long event runs until 7 December. Pyukumuku arrives in three-star raids and through the event GO Pass, Mega Slowbro can reach Super Max Level for the first time, and the free pass unlocks double raid XP at rank 10.",
+      "links": [
+        {
+          "label": "Pokémon GO",
+          "url": "https://pokemongo.com/news/tropical-paradise-2026"
+        }
+      ]
+    },
+    {
+      "title": "🐉 Monster Hunter Wilds climbs into the Switch 2 eShop top three ahead of its 4 December launch",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ],
+      "body": "Pre-loads are now live, and the Xenoblade Chronicles 3 upgrade pack sits at number five ahead of that game's Switch 2 Edition on 3 December. Ocarina of Time still tops the chart.",
+      "links": [
+        {
+          "label": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026"
+        }
+      ]
+    },
+    {
+      "title": "🥊 Tekken's Reina joins Fatal Fury: City of the Wolves on 17 December, and Season 4 is on the way",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ],
+      "body": "SNK released a second Reina trailer and confirmed Season 4, \"Rise of the Eclipse\", begins in January 2027, with Alfred teased as its first fighter.",
+      "links": [
+        {
+          "label": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+        },
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab"
+        }
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "title": "ZeniMax Media is being renamed Bethesda Softworks, and Bethesda hopes Arkane Lyon finds a buyer",
+      "tags": [
+        "Industry",
+        "Xbox"
+      ],
+      "body": "Bethesda president Jill Braff told The Washington Post that \"nobody's forcing anybody to build anything they don't want to build\", after Obsidian was moved from an Avowed sequel to a new Fallout RPG. She hopes Arkane Lyon, working on Marvel's Blade, can be acquired the way Krafton saved Tango Gameworks.",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+        }
+      ]
+    },
+    {
+      "title": "Until Dawn studio Supermassive is hiring for an unannounced \"psychological horror adventure\"",
+      "tags": [
+        "Industry"
+      ],
+      "body": "A Design Director listing says it's being made with \"a major global publisher\" and should stay \"true to the franchise's established pillars\", with stealth, environmental puzzles and wordless storytelling. No title or publisher is confirmed.",
+      "links": [
+        {
+          "label": "Insider Gaming",
+          "url": "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/"
+        }
+      ]
+    },
+    {
+      "title": "#SaveMassEffect fans restore BioWare's website after EA takes it down",
+      "tags": [
+        "Industry",
+        "RPG"
+      ],
+      "body": "EA pulled the closed studio's site on 26 November. Campaigners have rebuilt most of it as Vigil's Archive, with hundreds of blog posts back to 2008, and their petition has passed 337,000 signatures.",
+      "links": [
+        {
+          "label": "Windows Central",
+          "url": "https://www.windowscentral.com/gaming/savemasseffect-fans-rescue-18-years-of-biowares-website-history-efter-ea-officially-pulls-the-plug"
+        }
+      ]
+    },
+    {
+      "title": "Rhythm roguelike Ratatan passes 200,000 sales",
+      "tags": [
+        "Industry",
+        "PS5",
+        "Switch 2"
+      ],
+      "body": "It left early access on PS5, Xbox, Switch 2 and PC in October. Version 1.3.0 lands in mid-December alongside the Steam Winter Sale, and GOG and Switch versions are in development.",
+      "links": [
+        {
+          "label": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000"
+        }
+      ]
+    },
+    {
+      "title": "Switch 2 drops to £359 in the UK for Cyber Monday",
+      "tags": [
+        "Industry",
+        "Switch 2"
+      ],
+      "body": "JoyBuy has the console down from £419.99, close to its lowest UK price, while the US Mario Kart World bundle is $499.99. Discounts are measured against September's higher prices.",
+      "links": [
+        {
+          "label": "Creative Bloq",
+          "url": "https://www.creativebloq.com/live/news/nintendo-switch-deals-cyber-monday-black-friday-sunday"
+        }
+      ]
+    }
+  ],
+  "releases_link": "https://www.pushsquare.com/guides/new-ps5-games-release-dates-in-2026",
+  "releases": [
+    {
+      "date": "30 Nov",
+      "title": "Pokémon GO: Twilight Wishes",
+      "note": "Final event of the season ends",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "30 Nov",
+      "title": "Game Pass departures",
+      "note": "Banishers and Aliens: Dark Descent leave",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "30 Nov",
+      "title": "Steam Awards nominations",
+      "note": "Close; voting opens 17 Dec",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Subnautica 2: Tar Trek",
+      "note": "Tar Delta and frog chassis",
+      "tags": [
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Skate Season 5 ends",
+      "note": "Last season before regular updates",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Minecraft Dungeons II: The Humblers Awaken",
+      "note": "First paid DLC plus free update",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Dune: Awakening: Blood and Ice",
+      "note": "Free expansion",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Gears of War: E-Day Season 2",
+      "note": "Legacy",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Hela: Of Mice & Magic",
+      "note": "Day one on Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "The Outlast Trials",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Pokémon GO: Daydream Destinations",
+      "note": "New season begins",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Pokémon GO: Tropical Paradise",
+      "note": "Pyukumuku debuts; runs to 7 Dec",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Diablo 4: Season of Tyrael's Gambit",
+      "note": "Season 16 begins",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "PS Plus Essential December games",
+      "note": "THPS 3 + 4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "The Outer Worlds 2: Side Effects Guaranteed",
+      "note": "First expansion",
+      "tags": [
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon Champions balance update",
+      "note": "Move and ability changes",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon TCG Pocket Limited Battles",
+      "note": "Event ends",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "RuneScape",
+      "note": "Adventure Guide replaces DailyScape; UI overhaul",
+      "tags": [
+        "PC",
+        "Mobile",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Xenoblade Chronicles 3",
+      "note": "Switch 2 Edition",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "note": "Monster-raising RPG, demo out now",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Aeterna Lucis",
+      "note": "Aeterna Noctis sequel",
+      "tags": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Rayman Legends Retold",
+      "note": "Aims for 60fps on Switch 2",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Freestyle Football 2",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "note": "RTS returns with Adeptus Mechanicus",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Edge of Memories",
+      "note": "Nacon action RPG",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Monster Hunter Wilds",
+      "note": "Switch 2 version",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "5 Dec",
+      "title": "Switch 2 Mario Kart World bundle deal",
+      "note": "$50 off ends",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Mouse Work",
+      "note": "Nitrome party game",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Coral Island",
+      "note": "Switch 2 version plus 1.4 update",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Marathon: Symbiosis",
+      "note": "PvE and deathmatch modes",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Pokémon Champions × Pokémon GO",
+      "note": "Collab runs until 18 Dec",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "RuneScape: Dragonwilds Luminance",
+      "note": "Elves and a Prayer skill",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Switch 2",
+        "Survival"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Pokémon Pokopia: Dazzling Decorations",
+      "note": "Expansion Pass Part 2",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Warframe: Tau",
+      "note": "Second solar system",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Professor Layton and the New World of Steam",
+      "note": "PS5 pre-orders open",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "The Game Awards 2026",
+      "note": "Fan voting closes 9 Dec",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "8BitDo GC Bluetooth Gamepad",
+      "note": "GameCube-style pad",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "11 Dec",
+      "title": "Hollow Knight: Silksong: Sea of Sorrow",
+      "note": "Free expansion",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Switch",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Fatal Fury: City of the Wolves: Reina",
+      "note": "Tekken guest fighter",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "14 Dec",
+      "title": "Nubby's Number Factory",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "note": "Free upgrade for owners",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "PS Plus Extra departures",
+      "note": "Granblue Fantasy: Relink and Somerville leave",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Nioh 3: Bloody Insurrection",
+      "note": "Second DLC",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "24 Dec",
+      "title": "Hitman: The Mutiny",
+      "note": "Free Lenny Kravitz Elusive Target ends",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "HARK THE GHOUL",
+      "note": "Dungeon crawler",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Metroid Ravenous",
+      "note": "New 2D Metroid",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Nioh 3 Complete Edition",
+      "note": "Adds Xbox Series X|S",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "PS5 Prism Collection",
+      "note": "See-through DualSense",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "Romancing SaGa 3: Destinies United",
+      "note": "Moved up from 16 Feb",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "7 Apr 2027",
+      "title": "Exodus",
+      "note": "PC specs revealed",
+      "tags": [
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "12 Feb 2027",
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "note": "Multiplat incl Switch 2",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "Early 2027",
+      "title": "Star Wars: Galactic Racer Free Play",
+      "note": "Adds split-screen",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "May 2027",
+      "title": "Guild Saga: Vanished Worlds",
+      "note": "Tactical RPG",
+      "tags": [
+        "PS5",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2027",
+      "title": "Pokémon Winds / Waves",
+      "note": "Crucial Switch 2 release, per Nintendo",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "2 Apr 2027",
+      "title": "Sea of Stars: Sunset Edition",
+      "note": "Switch 2 physical, all DLC",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "8 Apr 2027",
+      "title": "Final Fantasy VII Revelation",
+      "note": "Switch 2 day-one among others",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "20 May 2027",
+      "title": "God of War Laufey",
+      "note": "Delayed from 16 Feb",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "13 May 2027",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "note": "Roguelite spin-off",
+      "tags": [
+        "Switch 2"
+      ]
+    }
+  ],
+  "x_post": {
+    "template": "haul",
+    "data": {
+      "title": "Monday's haul",
+      "items": [
+        {
+          "emoji": "🔐",
+          "text": "RuneScape hack exposes emails"
+        },
+        {
+          "emoji": "🏜️",
+          "text": "Elder Scrolls 6 is on track"
+        },
+        {
+          "emoji": "🏢",
+          "text": "ZeniMax takes Bethesda's name"
+        },
+        {
+          "emoji": "🕯️",
+          "text": "Supermassive plans new horror"
+        },
+        {
+          "emoji": "📚",
+          "text": "Fans rescue BioWare's website"
+        }
+      ],
+      "date": "2026-11-30"
+    },
+    "text": "Monday's haul:\n\n🔐 RuneScape hack exposes emails\n🏜️ Elder Scrolls 6 is on track\n🏢 ZeniMax takes Bethesda's name\n🕯️ Supermassive plans new horror\n📚 Fans rescue BioWare's website\n\nFull roundup 👇\nhttps://loot-gaming-roundup.vercel.app/2026-11-30",
+    "image": "/x/2026-11-30.png",
+    "time": "08:30"
+  }
+}
