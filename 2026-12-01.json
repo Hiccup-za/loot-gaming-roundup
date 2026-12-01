@@ -1,0 +1,853 @@
+{
+  "date": "2026-12-01",
+  "date_label": "Tuesday 1 December 2026",
+  "published_at": "2026-12-01T08:00:00+02:00",
+  "your_games": [
+    {
+      "title": "🔋 Nintendo's revised Switch 2 lets you swap the battery with an ordinary screwdriver, and South Africa is getting it",
+      "tags": [
+        "Switch 2"
+      ],
+      "body": "iFixit's teardown of the updated European model shows the battery now lifts out after removing standard Phillips screws, with no special tools, adhesive foam or alcohol needed. The Joy-Con 2 batteries are screwed in rather than glued too. The change is for EU battery rules that kick in on 18 February 2027, so the revision only goes to territories where Nintendo of Europe does business, including the UK, Germany and South Africa, but not Japan or the Americas. Battery capacity dips slightly to 5,172mAh and the console gains about 10g.",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
+        },
+        {
+          "label": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/132972/nintendo-switch2-europe-revised-model-easier-battery-replacement"
+        }
+      ]
+    },
+    {
+      "title": "🚗 GTA 6's biggest patch yet fixes autosaves, character switching and an Xbox frame-rate glitch",
+      "tags": [
+        "PS5",
+        "Xbox"
+      ],
+      "body": "Rockstar's second update since launch covers game-breaking bugs, characters you couldn't switch between, autosave problems, odd NPC behaviour and \"incorrect police behavior and dialogue\". It also fixes an incorrect frame rate on Xbox Series X and S after resuming the game, plus oddities like the player getting stuck \"permanently sweaty\".",
+      "links": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30"
+        }
+      ]
+    },
+    {
+      "title": "🪓 Valheim's 1.0.32 hotfix puts Peaceful Meadows and Dark Meadows back where they belong",
+      "tags": [
+        "PC",
+        "Xbox",
+        "Switch 2",
+        "Survival"
+      ],
+      "body": "Iron Gate says some Peaceful Meadows had suddenly turned into Dark Meadows, and this hotfix restores the alt-biomes to their previous places. It also fixes a crash on Xbox Quick Resume. The patch is network compatible with 1.0.30 and later, so crossplay keeps working while consoles catch up.",
+      "links": [
+        {
+          "label": "Valheim",
+          "url": "https://valheim.com/news/hotfix-1-0-32/"
+        }
+      ]
+    },
+    {
+      "title": "🏮 Where Winds Meet's Jiangnan expansion opens a canal city on 25 December",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ],
+      "body": "The open-world wuxia RPG's largest expansion since launch starts in Hangzhou, a water city with more than 15,000 reactive NPCs and over 500 boats, designed with Oscar-winning production designer Tim Yip. Choices ripple across the region's storylines, and the Blood and Silk and Into the Green campaigns come with it. A Beyond Showcase 2027 livestream airs on 4 December at 14:30 SAST.",
+      "links": [
+        {
+          "label": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+        }
+      ]
+    },
+    {
+      "title": "🎁 Jagex is giving RuneScape members a free day after the data breach",
+      "tags": [
+        "PC",
+        "Mobile",
+        "RPG"
+      ],
+      "body": "Anyone who was a member on Saturday 28 November and played at least once since 1 November gets a day of membership back, covering the roughly 16 hours logins were offline and the patchy service after. Codes land in your player inbox during December, date to be confirmed. If you haven't changed your password since 28 November, Jagex still recommends doing it.",
+      "links": [
+        {
+          "label": "RuneScape",
+          "url": "https://secure.runescape.com/m=news/november-28-downtime"
+        }
+      ]
+    },
+    {
+      "title": "🏆 Ocarina of Time, Pokémon Pokopia and Fire Emblem make The Game Awards' fan-voted shortlist",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ],
+      "body": "Round one of the Players' Voice vote is open, with 30 nominees including Fire Emblem: Fortune's Weave, GTA 6, No Man's Sky, Arc Raiders and Queen's Domain. Pick your top 10 on The Game Awards site; the winners move on to round two ahead of the show on 10 December.",
+      "links": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-choice"
+        }
+      ]
+    },
+    {
+      "title": "🕊️ ARC Raiders brings PvE back for good as the Ceasefire map condition on 8 December",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
+      "body": "Ceasefire is always live on at least one map and rotates, so you can pick it for PvE or any other map for classic PvPvE. Bull Rush no longer affects other raiders, players can't block each other, ARC gets tougher, and the rarest drops are swapped for more items one tier down. Embark says 86% of surveyed players wanted PvE to stay.",
+      "links": [
+        {
+          "label": "ARC Raiders",
+          "url": "https://arcraiders.com/news/pve-returns-as-map-condition"
+        }
+      ]
+    },
+    {
+      "title": "⚔️ Attack on Titan 3's PS5 demo lets you build your scout before the 10 December launch",
+      "tags": [
+        "PS5"
+      ],
+      "body": "The demo includes a slice of the story and full character creation. Story progress doesn't carry over, but your custom character does, and keeping the demo save unlocks Wings of Freedom Glasses in the full game.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/attack-on-titan-3-demo-arrives-on-ps5-complete-with-character-creation"
+        }
+      ]
+    },
+    {
+      "title": "🗡️ Phantom Blade Zero's studio is already making new content",
+      "tags": [
+        "PS5",
+        "PC"
+      ],
+      "body": "Marking a month since launch, S-Game boss Soulframe Liang said \"new gameplay content is already in development, and the stories of Phantom Blade will continue to unfold\". Nearly half of players have finished the game, and Steam peaks still top 100,000.",
+      "links": [
+        {
+          "label": "Game Informer",
+          "url": "https://gameinformer.com/2026/11/30/phantom-blade-zero-new-gameplay-content-already-in-development-as-studio-reflects-on-one"
+        }
+      ]
+    },
+    {
+      "title": "🌱 Pokémon's month-long countdown ends with Evergreen, a 30th-anniversary music video",
+      "tags": [
+        "Pokémon"
+      ],
+      "body": "The six-minute video follows people going about their lives with Pokémon and ends with Winds & Waves' starters, Browt included. It's not the game reveal some fans hoped for.",
+      "links": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video"
+        }
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "title": "Valve cancels February's Steam Next Fest as a flood of new games swamps its reviews",
+      "tags": [
+        "Industry",
+        "PC"
+      ],
+      "body": "Valve says a substantial increase in games and demos, plus a backlog of new Steam Direct sign-ups, has slowed build reviews. No replacement event is planned; it aims to be ready for June, is hiring more reviewers and will update developers in early 2027. Games that release before June lose their Next Fest eligibility.",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+        }
+      ]
+    },
+    {
+      "title": "Quantic Dream lays off Star Wars Eclipse developers",
+      "tags": [
+        "Industry"
+      ],
+      "body": "QA testers and lead VFX supervisor Florent Ducasse, whose last day is 1 December, are among those leaving. French union STJV has said around 100 jobs are likely to go across Paris and Montreal, after the studio's MOBA Spellcasters Chronicles shut down.",
+      "links": [
+        {
+          "label": "GameSpot",
+          "url": "https://www.gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game/"
+        },
+        {
+          "label": "GamesBeat",
+          "url": "https://gamesbeat.com/fenris-creations-and-quantic-dream-lay-off-staff-amidst-holiday-season/"
+        }
+      ]
+    },
+    {
+      "title": "EVE Online studio Fenris Creations cuts jobs in Reykjavík and proposes more in London",
+      "tags": [
+        "Industry",
+        "PC"
+      ],
+      "body": "The former CCP Games didn't say how many people are affected. A community manager said the cuts mainly hit EVE Frontier and EVE Vanguard, with the EVE Online team minimally affected, and all three games continue.",
+      "links": [
+        {
+          "label": "GamesBeat",
+          "url": "https://gamesbeat.com/fenris-creations-and-quantic-dream-lay-off-staff-amidst-holiday-season/"
+        }
+      ]
+    },
+    {
+      "title": "GTA 6's soundtrack becomes the first game album to top the US Billboard 200",
+      "tags": [
+        "Industry",
+        "PS5",
+        "Xbox"
+      ],
+      "body": "It debuted at No. 1 with 165,000 equivalent units, including 57,000 vinyl sales across 11 variants, the biggest week ever for a game soundtrack. No game album had even reached the top 20 before.",
+      "links": [
+        {
+          "label": "Billboard",
+          "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+        }
+      ]
+    },
+    {
+      "title": "Ion Hazzikostas takes over as World of Warcraft's executive producer",
+      "tags": [
+        "Industry",
+        "PC",
+        "RPG"
+      ],
+      "body": "Holly Longdale moves to lead a new Blizzard group looking after legacy games like the original Warcraft, StarCraft and Diablo, and Heroes of the Storm, and bringing its worlds to more people. Hazzikostas says players will hear more about WoW's future in the coming weeks and months.",
+      "links": [
+        {
+          "label": "Blizzard",
+          "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315284"
+        }
+      ]
+    }
+  ],
+  "releases_link": "https://www.pushsquare.com/guides/new-ps5-games-release-dates-in-2026",
+  "releases": [
+    {
+      "date": "1 Dec",
+      "title": "Subnautica 2: Tar Trek",
+      "note": "Tar Delta and frog chassis",
+      "tags": [
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Skate Season 5 ends",
+      "note": "Last season before regular updates",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Minecraft Dungeons II: The Humblers Awaken",
+      "note": "First paid DLC plus free update",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Dune: Awakening: Blood and Ice",
+      "note": "Free expansion out today",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Gears of War: E-Day Season 2",
+      "note": "Legacy: Wingman returns for good",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Hela: Of Mice & Magic",
+      "note": "Day one on Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "The Outlast Trials",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Pokémon GO: Daydream Destinations",
+      "note": "New season begins",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Pokémon GO: Tropical Paradise",
+      "note": "Pyukumuku debuts; runs to 7 Dec",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Diablo 4: Season of Tyrael's Gambit",
+      "note": "Season 16 begins",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "PS Plus Essential December games",
+      "note": "THPS 3 + 4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "1 Dec",
+      "title": "Attack on Titan 3 demo",
+      "note": "Character carries over",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "The Outer Worlds 2: Side Effects Guaranteed",
+      "note": "First expansion",
+      "tags": [
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon Champions balance update",
+      "note": "Move and ability changes",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "Pokémon TCG Pocket Limited Battles",
+      "note": "Event ends",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "2 Dec",
+      "title": "RuneScape",
+      "note": "Adventure Guide replaces DailyScape; UI overhaul",
+      "tags": [
+        "PC",
+        "Mobile",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Xenoblade Chronicles 3",
+      "note": "Switch 2 Edition",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "note": "Monster-raising RPG, demo out now",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Aeterna Lucis",
+      "note": "Aeterna Noctis sequel",
+      "tags": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Rayman Legends Retold",
+      "note": "Aims for 60fps on Switch 2",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Freestyle Football 2",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "note": "RTS returns with Adeptus Mechanicus",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Edge of Memories",
+      "note": "Nacon action RPG",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "3 Dec",
+      "title": "Devolver Direct",
+      "note": "Volvy's Game Factory showcase",
+      "tags": [
+        "PC"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Monster Hunter Wilds",
+      "note": "Switch 2 version",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Where Winds Meet: Beyond Showcase 2027",
+      "note": "Livestream, 14:30 SAST",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "5 Dec",
+      "title": "Switch 2 Mario Kart World bundle deal",
+      "note": "$50 off ends",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Mouse Work",
+      "note": "Nitrome party game",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Coral Island",
+      "note": "Switch 2 version plus 1.4 update",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Marathon: Symbiosis",
+      "note": "PvE and deathmatch modes",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Pokémon Champions × Pokémon GO",
+      "note": "Collab runs until 18 Dec",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "RuneScape: Dragonwilds Luminance",
+      "note": "Elves and a Prayer skill",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Switch 2",
+        "Survival"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "ARC Raiders: Ceasefire",
+      "note": "PvE returns as a map condition",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Pokémon Pokopia: Dazzling Decorations",
+      "note": "Expansion Pass Part 2",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Warframe: Tau",
+      "note": "Second solar system",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Professor Layton and the New World of Steam",
+      "note": "PS5 pre-orders open",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "The Game Awards 2026",
+      "note": "Fan voting closes 9 Dec",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "8BitDo GC Bluetooth Gamepad",
+      "note": "GameCube-style pad",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Attack on Titan 3",
+      "note": "Full launch",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "11 Dec",
+      "title": "Hollow Knight: Silksong: Sea of Sorrow",
+      "note": "Free expansion",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Switch",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Fatal Fury: City of the Wolves: Reina",
+      "note": "Tekken guest fighter",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "14 Dec",
+      "title": "Nubby's Number Factory",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "note": "Free upgrade for owners",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "PS Plus Extra departures",
+      "note": "Granblue Fantasy: Relink and Somerville leave",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Nioh 3: Bloody Insurrection",
+      "note": "Second DLC",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "24 Dec",
+      "title": "Hitman: The Mutiny",
+      "note": "Free Lenny Kravitz Elusive Target ends",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "25 Dec",
+      "title": "Where Winds Meet: Jiangnan",
+      "note": "Largest expansion yet",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "HARK THE GHOUL",
+      "note": "Dungeon crawler",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Metroid Ravenous",
+      "note": "New 2D Metroid",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Nioh 3 Complete Edition",
+      "note": "Adds Xbox Series X|S",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "PS5 Prism Collection",
+      "note": "See-through DualSense",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "Romancing SaGa 3: Destinies United",
+      "note": "Moved up from 16 Feb",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "7 Apr 2027",
+      "title": "Exodus",
+      "note": "PC specs revealed",
+      "tags": [
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "12 Feb 2027",
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "note": "Multiplat incl Switch 2",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "Early 2027",
+      "title": "Star Wars: Galactic Racer Free Play",
+      "note": "Adds split-screen",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "May 2027",
+      "title": "Guild Saga: Vanished Worlds",
+      "note": "Tactical RPG",
+      "tags": [
+        "PS5",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2027",
+      "title": "Pokémon Winds / Waves",
+      "note": "Crucial Switch 2 release, per Nintendo",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "2 Apr 2027",
+      "title": "Sea of Stars: Sunset Edition",
+      "note": "Switch 2 physical, all DLC",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "8 Apr 2027",
+      "title": "Final Fantasy VII Revelation",
+      "note": "Switch 2 day-one among others",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "20 May 2027",
+      "title": "God of War Laufey",
+      "note": "Delayed from 16 Feb",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "13 May 2027",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "note": "Roguelite spin-off",
+      "tags": [
+        "Switch 2"
+      ]
+    }
+  ],
+  "x_post": {
+    "template": "haul",
+    "data": {
+      "title": "Tuesday's haul",
+      "items": [
+        {
+          "emoji": "🔋",
+          "text": "Revised Switch 2 eases repairs"
+        },
+        {
+          "emoji": "🚗",
+          "text": "GTA 6 patch fixes major bugs"
+        },
+        {
+          "emoji": "🎪",
+          "text": "Valve cancels Steam Next Fest"
+        },
+        {
+          "emoji": "✂️",
+          "text": "Quantic Dream lays off staff"
+        },
+        {
+          "emoji": "🎵",
+          "text": "GTA 6 album tops US chart"
+        }
+      ],
+      "date": "2026-12-01"
+    },
+    "text": "Tuesday's haul:\n\n🔋 Revised Switch 2 eases repairs\n🚗 GTA 6 patch fixes major bugs\n🎪 Valve cancels Steam Next Fest\n✂️ Quantic Dream lays off staff\n🎵 GTA 6 album tops US chart\n\nFull roundup 👇\nhttps://loot-gaming-roundup.vercel.app/2026-12-01",
+    "image": "/x/2026-12-01.png",
+    "time": "08:30"
+  },
+  "views_snapshot": {
+    "window_start": "2026-12-01T08:00:00+02:00",
+    "window_end": "2026-12-01T06:52:56.693903+02:00",
+    "fetched_at": "2026-12-01T06:52:58.507654+02:00",
+    "total_unique_visitors": 0,
+    "series": []
+  }
+}
