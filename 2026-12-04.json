@@ -1,0 +1,793 @@
+{
+  "date": "2026-12-04",
+  "date_label": "Friday 4 December 2026",
+  "published_at": "2026-12-04T08:00:00+02:00",
+  "your_games": [
+    {
+      "title": "🦾 Marvel's Iron Man's debut trailer sets a 2027 release window, with an Iron Man Direct on 20 January",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ],
+      "body": "EA Motive's single-player action-adventure tells an all-new story set early in Tony Stark's career, as he flies across Chicago and beyond and builds a big arsenal of customised armour in his lab. A Marvel's Iron Man Direct on 20 January 2027, on YouTube and Disney+, will go in depth on its four-quadrant combat, repulsor-powered flight and customisation.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+        },
+        {
+          "label": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/marvels-iron-man-releases-on-xbox-in-2027-and-heres-the-first-trailer"
+        }
+      ]
+    },
+    {
+      "title": "🐺 The Witcher 4 will be at The Game Awards next week",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ],
+      "body": "Geoff Keighley told Witcher fans to keep an eye on the show, and the official Witcher account replied with a Ciri gif, which CD Projekt Red's follow-up all but confirms is a Witcher 4 update. The show is on Thursday 10 December. With the game slated for 2028, don't expect a release date; another gameplay slice is more likely.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
+        },
+        {
+          "label": "Eurogamer",
+          "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+        }
+      ]
+    },
+    {
+      "title": "🐾 Palworld's version 1.1 'Side by Side' update lands on 15 December",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Survival"
+      ],
+      "body": "Pocketpair's next big update lets you recruit the tower bosses as allies, among other additions.",
+      "links": [
+        {
+          "label": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+        }
+      ]
+    },
+    {
+      "title": "⚔️ Xenoblade Chronicles 3's Switch 2 Edition is a stellar upgrade, but Heroes' Vault lets it down",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ],
+      "body": "Nintendo Life's impressions: sharper resolution and 60fps make the presentation 'absolutely top-notch' next to the soft, 30fps Switch original. The edition also adds the new Heroes' Vault mode and Shimmer, a new campaign Hero, but Heroes' Vault is the weak spot. The whole Xenoblade series is now on Switch 2 ahead of Genesis in the new year.",
+      "links": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/previews/impressions-xenoblade-chronicles-3-gets-a-stellar-upgrade-on-switch-2-but-heroes-vault-lets-it-down"
+        }
+      ]
+    },
+    {
+      "title": "📜 Fate/Extra Record gets an 'expansive' PS5 demo on 18 December",
+      "tags": [
+        "PS5",
+        "RPG"
+      ],
+      "body": "The demo covers the whole opening act of the turn-based RPG, a ground-up remake of the PSP original, and your progress carries over. The full game launches on 28 January 2027.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself"
+        }
+      ]
+    },
+    {
+      "title": "📼 Cassette Beasts 2002 launches on 4 March 2027",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ],
+      "body": "Raw Fury and Bytten Studio's retro creature-collector RPG is set in Nodnol, an ode to 2000s London, with more than 250 beasts to record and transform into. It's pitched as a good starting point for newcomers as well as returning fans.",
+      "links": [
+        {
+          "label": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027"
+        }
+      ]
+    },
+    {
+      "title": "🦋 Granblue Fantasy: Relink - Endless Ragnarok version 2.1.1 is out, with new paid outfits",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ],
+      "body": "The free update adds 'Backup Reserve' characters, who automatically fill empty team slots online, plus clearer Aura icons and character shield indicators. Narmaya and Seofon get new outfits as paid extras.",
+      "links": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/granblue-fantasy-relink-switch-2-update-and-new-outfits-now-available-here-are-all-the-details"
+        }
+      ]
+    },
+    {
+      "title": "🏎️ Mario Kart World version 1.9.1 fixes replays and assists",
+      "tags": [
+        "Switch 2"
+      ],
+      "body": "A smaller patch than the last one. Main-menu replays now show courses, vehicles and item boxes properly, and Smart Steering, Auto-Accelerate and Auto-Use Item work again after watching a replay. Dash Mushroom counts in Time Trial replays are fixed too.",
+      "links": [
+        {
+          "label": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes"
+        }
+      ]
+    },
+    {
+      "title": "👽 Nightdive is remastering 1996 FPS Alien Trilogy for PS5 in 2027",
+      "tags": [
+        "PS5"
+      ],
+      "body": "It's coming to PS5 and PS4. Expect new textures and sprites, a mission progress tracker, an upgraded HUD, a better save system and a new, harder difficulty. Nightdive's Thief remaster landed on PS5 this week.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5"
+        }
+      ]
+    },
+    {
+      "title": "🤖 Rumour: FromSoftware could reveal a mech action game called GHOSTLIGHTS at The Game Awards",
+      "tags": [
+        "Rumour"
+      ],
+      "body": "Chinese leaker Longqi Bangbangtang, who has a decent but not spotless FromSoftware record, says it's a single-player game directed by Armored Core 6's Masaru Yamamura, mixing on-foot combat with piloting giant mechs. Treat it as unconfirmed.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-elden-ring-dev-fromsoftware-set-to-unveil-ambitious-new-project-at-the-game-awards"
+        }
+      ]
+    },
+    {
+      "title": "🎯 ARC Raiders surprise-drops into Xbox Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ],
+      "body": "The extraction shooter joined Game Pass Ultimate, Premium and PC Game Pass yesterday without warning, alongside Freestyle Football 2 and PC-only Dumpster Gang.",
+      "links": [
+        {
+          "label": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/three-more-games-added-to-xbox-game-pass-highlighted-by-a-massive-arc-raiders-surprise"
+        }
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "title": "Activision names Methodical Games as the new studio making the next Halo",
+      "tags": [
+        "Industry",
+        "Xbox"
+      ],
+      "body": "Now that Halo is under Activision, the new studio is led by veterans of Halo, Titanfall, Gears of War, Fortnite, Destiny and Apex Legends. Activision president Rob Kostich says the goal is the best Halo game ever.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+        },
+        {
+          "label": "VGC",
+          "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/"
+        }
+      ]
+    },
+    {
+      "title": "Sony is taking pre-orders for refurbished PS5s as stock dries up after GTA 6",
+      "tags": [
+        "Industry",
+        "PS5"
+      ],
+      "body": "In the US, PS Direct is selling Sony-certified refurbished consoles with a 12-month warranty: $499 for the Digital Edition and $549 for the disc model. They ship on 18 December. There's no refurbished PS5 Pro.",
+      "links": [
+        {
+          "label": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units"
+        }
+      ]
+    },
+    {
+      "title": "Xbox ends duplicate Achievements and plans to bring back tiered Gamerscore",
+      "tags": [
+        "Industry",
+        "Xbox"
+      ],
+      "body": "Xbox CTO Scott Van Vliet says it's updating Store, Achievement and Gamerscore policies to keep achievements meaningful, starting by ending duplicate Achievements for the same game across platforms. GamesIndustry.biz's sources say smaller games will get easier approval but award less than 1,000G.",
+      "links": [
+        {
+          "label": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-achievements-are-changing-smaller-games-could-launch-with-less-than-1000g"
+        }
+      ]
+    },
+    {
+      "title": "Bloomberg: fears over GTA 6 bonuses put Rockstar staff off voting for a union",
+      "tags": [
+        "Industry"
+      ],
+      "body": "People familiar with the talks told Bloomberg that executives said staff couldn't negotiate their own bonuses if the union won recognition. That 'spooked' many workers who were expecting big bonuses after GTA 6.",
+      "links": [
+        {
+          "label": "Eurogamer",
+          "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb"
+        }
+      ]
+    },
+    {
+      "title": "GTA 6 tops Japan's physical chart for a second week, as Switch 2 replaces PS5 in the hardware chart",
+      "tags": [
+        "Industry",
+        "PS5",
+        "Switch 2"
+      ],
+      "body": "Famitsu has the PS5 code-in-a-box edition at 248,883 copies after two weeks. That's well behind the Ocarina of Time remake's 688,080, but it's still number one, with the whole top five unchanged. On the hardware side, Switch 2 replaced PS5 in the chart.",
+      "links": [
+        {
+          "label": "VGC",
+          "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/"
+        }
+      ]
+    }
+  ],
+  "releases_link": "https://www.pushsquare.com/guides/new-ps5-games-release-dates-in-2026",
+  "releases": [
+    {
+      "date": "4 Dec",
+      "title": "Monster Hunter Wilds",
+      "note": "Switch 2 version, reviewing well",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Octopath Traveler 0 anniversary update",
+      "note": "Elliot and a secret boss, 03:00 SAST",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Switch",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Dec",
+      "title": "Where Winds Meet: Beyond Showcase 2027",
+      "note": "Livestream, 14:30 SAST",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "5 Dec",
+      "title": "Switch 2 Mario Kart World bundle deal",
+      "note": "$50 off ends",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Mouse Work",
+      "note": "Nitrome party game",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "7 Dec",
+      "title": "Coral Island",
+      "note": "Switch 2 version plus 1.4 update",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Marathon: Symbiosis",
+      "note": "PvE and deathmatch modes",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "Pokémon Champions × Pokémon GO",
+      "note": "Collab runs until 18 Dec",
+      "tags": [
+        "Switch 2",
+        "Switch",
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "RuneScape: Dragonwilds Luminance",
+      "note": "Elves and a Prayer skill",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Switch 2",
+        "Survival"
+      ]
+    },
+    {
+      "date": "8 Dec",
+      "title": "ARC Raiders: Ceasefire",
+      "note": "PvE returns as a map condition",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Pokémon Pokopia: Dazzling Decorations",
+      "note": "Expansion Pass Part 2, plus free 3.0.0 update",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    },
+    {
+      "date": "9 Dec",
+      "title": "Warframe: Tau",
+      "note": "Second solar system",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Professor Layton and the New World of Steam",
+      "note": "PS5 pre-orders open",
+      "tags": [
+        "PS5",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "The Game Awards 2026",
+      "note": "Fan voting closes 9 Dec",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "8BitDo GC Bluetooth Gamepad",
+      "note": "GameCube-style pad",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "10 Dec",
+      "title": "Attack on Titan 3",
+      "note": "Full launch",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "11 Dec",
+      "title": "Hollow Knight: Silksong: Sea of Sorrow",
+      "note": "Free expansion",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Switch",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "14 Dec",
+      "title": "Nubby's Number Factory",
+      "note": "Joins Game Pass",
+      "tags": [
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "note": "Free upgrade for owners",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "PS Plus Extra departures",
+      "note": "Granblue Fantasy: Relink and Somerville leave",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "15 Dec",
+      "title": "Palworld v1.1 'Side by Side'",
+      "note": "Recruit tower bosses",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "16 Dec",
+      "title": "Pokémon TCG Pocket: Legend of the Silver Ocean",
+      "note": "Lugia ex expansion, 03:00 SAST",
+      "tags": [
+        "Pokémon",
+        "Mobile"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Fatal Fury: City of the Wolves: Reina",
+      "note": "Tekken guest fighter",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "17 Dec",
+      "title": "Nioh 3: Bloody Insurrection",
+      "note": "Second DLC",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "18 Dec",
+      "title": "Fate/Extra Record demo",
+      "note": "Progress carries over",
+      "tags": [
+        "PS5",
+        "RPG"
+      ]
+    },
+    {
+      "date": "18 Dec",
+      "title": "Refurbished PS5s ship (US)",
+      "note": "Pre-order on PS Direct",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "22 Dec",
+      "title": "Demon Turf: Switch 2 Edition",
+      "note": "75% off for Switch 1 owners",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "24 Dec",
+      "title": "Hitman: The Mutiny",
+      "note": "Free Lenny Kravitz Elusive Target ends",
+      "tags": [
+        "PS5",
+        "Switch 2",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "25 Dec",
+      "title": "Where Winds Meet: Jiangnan",
+      "note": "Largest expansion yet",
+      "tags": [
+        "PS5",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "20 Jan 2027",
+      "title": "Marvel's Iron Man Direct",
+      "note": "YouTube and Disney+",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "HARK THE GHOUL",
+      "note": "Dungeon crawler",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "Switch",
+        "PC"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "Demon Tides",
+      "note": "Demon Turf sequel",
+      "tags": [
+        "Switch 2",
+        "Switch"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "Panzer Dragoon II Zwei: Remake",
+      "note": "$24.99, now on Switch 2",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "21 Jan 2027",
+      "title": "Broken Sword: The Smoking Mirror",
+      "note": "Remastered sequel",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Metroid Ravenous",
+      "note": "New 2D Metroid",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "28 Jan 2027",
+      "title": "Nioh 3 Complete Edition",
+      "note": "Adds Xbox Series X|S",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "PS5 Prism Collection",
+      "note": "See-through DualSense",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "Metro 2039",
+      "note": "Gone gold",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "4 Feb 2027",
+      "title": "Romancing SaGa 3: Destinies United",
+      "note": "Moved up from 16 Feb",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "12 Feb 2027",
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "note": "Multiplat incl Switch 2",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC"
+      ]
+    },
+    {
+      "date": "2 Mar 2027",
+      "title": "State of Decay 3",
+      "note": "PC early access, consoles later",
+      "tags": [
+        "PC",
+        "Survival"
+      ]
+    },
+    {
+      "date": "4 Mar 2027",
+      "title": "Kirby and the World Beyond",
+      "note": "Plus Joy-Con 2 Kirby Edition",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "4 Mar 2027",
+      "title": "Cassette Beasts 2002",
+      "note": "Creature-collector RPG",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "Switch 2",
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "11 Mar 2027",
+      "title": "The Talos Principle III",
+      "note": "Adds Xbox Series",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "Early 2027",
+      "title": "Star Wars: Galactic Racer Free Play",
+      "note": "Adds split-screen",
+      "tags": [
+        "PS5",
+        "Xbox",
+        "PC"
+      ]
+    },
+    {
+      "date": "2 Apr 2027",
+      "title": "Sea of Stars: Sunset Edition",
+      "note": "Switch 2 physical, all DLC",
+      "tags": [
+        "Switch 2",
+        "RPG"
+      ]
+    },
+    {
+      "date": "7 Apr 2027",
+      "title": "Exodus",
+      "note": "PC specs revealed",
+      "tags": [
+        "PC",
+        "RPG"
+      ]
+    },
+    {
+      "date": "8 Apr 2027",
+      "title": "Final Fantasy VII Revelation",
+      "note": "Switch 2 day-one among others",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "13 May 2027",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "note": "Roguelite spin-off",
+      "tags": [
+        "Switch 2"
+      ]
+    },
+    {
+      "date": "20 May 2027",
+      "title": "God of War Laufey",
+      "note": "Delayed from 16 Feb",
+      "tags": [
+        "PS5"
+      ]
+    },
+    {
+      "date": "May 2027",
+      "title": "Guild Saga: Vanished Worlds",
+      "note": "Tactical RPG",
+      "tags": [
+        "PS5",
+        "RPG"
+      ]
+    },
+    {
+      "date": "2027",
+      "title": "Pokémon Winds / Waves",
+      "note": "Crucial Switch 2 release, per Nintendo",
+      "tags": [
+        "Switch 2",
+        "Pokémon"
+      ]
+    }
+  ],
+  "x_post": {
+    "template": "haul",
+    "data": {
+      "title": "Friday's haul",
+      "items": [
+        {
+          "emoji": "🦾",
+          "text": "Iron Man lands in 2027"
+        },
+        {
+          "emoji": "🐺",
+          "text": "Witcher 4 set for Game Awards"
+        },
+        {
+          "emoji": "🐾",
+          "text": "Palworld update lands 15 Dec"
+        },
+        {
+          "emoji": "🪖",
+          "text": "New studio takes on Halo"
+        },
+        {
+          "emoji": "🛒",
+          "text": "Sony sells refurbished PS5s"
+        }
+      ],
+      "date": "2026-12-04"
+    },
+    "text": "Friday's haul:\n\n🦾 Iron Man lands in 2027\n🐺 Witcher 4 set for Game Awards\n🐾 Palworld update lands 15 Dec\n🪖 New studio takes on Halo\n🛒 Sony sells refurbished PS5s\n\nFull roundup 👇\nhttps://loot-gaming-roundup.vercel.app/2026-12-04",
+    "image": "/x/2026-12-04.png",
+    "time": "08:30"
+  },
+  "views_snapshot": {
+    "window_start": "2026-12-04T08:00:00+02:00",
+    "window_end": "2026-12-04T06:58:28.665334+02:00",
+    "fetched_at": "2026-12-04T06:58:30.505300+02:00",
+    "total_unique_visitors": 0,
+    "series": []
+  }
+}
