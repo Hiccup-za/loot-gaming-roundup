@@ -677,9 +677,22 @@
   },
   "views_snapshot": {
     "window_start": "2026-11-24T08:00:00+02:00",
-    "window_end": "2026-11-24T06:54:05.489133+02:00",
-    "fetched_at": "2026-11-24T06:54:07.740135+02:00",
+    "window_end": "2026-11-25T08:00:00+02:00",
+    "fetched_at": "2026-12-06T17:40:35.658163+02:00",
+    "granularity": "daily",
     "total_unique_visitors": 0,
-    "series": []
+    "primary_path": "/2026-11-24.html",
+    "series": [
+      {
+        "visitors": 0,
+        "tracked": true,
+        "date": "2026-11-24"
+      },
+      {
+        "visitors": 0,
+        "tracked": true,
+        "date": "2026-11-25"
+      }
+    ]
   }
 }

@@ -579,7 +579,7 @@
   "views_snapshot": {
     "window_start": "2026-11-18T08:00:00+02:00",
     "window_end": "2026-11-19T08:00:00+02:00",
-    "fetched_at": "2026-11-28T17:31:11.416344+02:00",
+    "fetched_at": "2026-12-06T17:40:21.744360+02:00",
     "granularity": "daily",
     "total_unique_visitors": 0,
     "primary_path": "/2026-11-18.html",
