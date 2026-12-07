@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1012">
+<script src="https://cdn.databuddy.cc/databuddy.js" data-client-id="d2f227a9-4c59-4917-b672-37f4eb3d81f9" data-track-outgoing-links="true" data-track-interactions="false" crossorigin="anonymous" async></script>
+<meta name="color-scheme" content="dark">
+<title>Loot's Gaming Roundup · Monday 7 December 2026</title>
+<meta name="description" content="Daily gaming news: your games, industry news and what's out this week.">
+<link rel="icon" href="/brand/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/brand/favicon-48.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png?v=2">
+<link rel="icon" type="image/png" sizes="512x512" href="/brand/favicon-512.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon-180.png?v=2">
+<link rel="manifest" href="/site.webmanifest?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loot's Gaming Roundup">
+<meta property="og:title" content="Loot's Gaming Roundup · Monday 7 December 2026">
+<meta property="og:description" content="Daily gaming news: your games, industry news and what's out this week.">
+<meta property="og:image" content="https://loot-gaming-roundup.vercel.app/brand/og-1200x630.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Loot's Gaming Roundup">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Loot's Gaming Roundup · Monday 7 December 2026">
+<meta name="twitter:description" content="Daily gaming news: your games, industry news and what's out this week.">
+<meta name="twitter:image" content="https://loot-gaming-roundup.vercel.app/brand/og-1200x630.png">
+<style>
+/* Loot's Gaming Roundup: clean modern news theme, dark mode
+   Drop-in replacement for the CSS string in build.py (same class names).
+   Fonts: Inter Tight (headlines/UI), Inter (body), JetBrains Mono (small meta). Free Google Fonts. */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=JetBrains+Mono:wght@500&display=swap");
+
+:root{
+  --bg:#0f1012;          /* page */
+  --surface:#17191c;     /* cards */
+  --surface-2:#1e2125;   /* hover, inset blocks */
+  --border:#2a2d32;      /* hairlines */
+  --border-strong:#3a3e45;
+  --text:#ededef;        /* 15.1:1 on surface */
+  --text-2:#b3b7bf;      /* body copy, 8.8:1 */
+  --text-3:#a3a8b1;      /* meta, 7.4:1 */
+  --accent:#f0b445;      /* crown gold: links, kicker, focus (9.5:1) */
+  --accent-hover:#ffc85e;
+  --accent-tint:rgba(240,180,69,.12);
+  /* Platform colours: functional only */
+  --ps:#6aa5ff; --nin:#ff6f6f; --xbox:#5ad18a; --pc:#b9bfca;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Inter Tight","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;min-height:100vh}
+:root{--gutter:18px;--bar-h:113px;--max:760px;--section-head-gap:12px}
+@media(min-width:720px){:root{--gutter:32px;--bar-h:89px}}
+.wrap{max-width:var(--max);margin:0 auto;padding:20px max(var(--gutter),env(safe-area-inset-right)) max(48px,env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
+@media(min-width:720px){.wrap{padding-top:28px;padding-bottom:72px}}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Sticky masthead bar: full-width background, contents on the column's left edge */
+header.masthead{position:sticky;top:0;z-index:50;background:rgba(15,16,18,.9);
+  -webkit-backdrop-filter:saturate(140%) blur(14px);backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid var(--border);padding-top:env(safe-area-inset-top)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header.masthead{background:var(--bg)}}
+.bar{max-width:var(--max);margin:0 auto;display:flex;flex-direction:column;gap:8px;
+  padding:10px max(var(--gutter),env(safe-area-inset-right)) 10px max(var(--gutter),env(safe-area-inset-left))}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;color:var(--text);text-decoration:none}
+.brand .logo{flex:0 0 auto;width:52px;height:52px;object-fit:contain;display:block;border-radius:0;background:none;border:0;box-shadow:none}
+h1{margin:0;min-width:0;font:800 20px/1.1 var(--head);letter-spacing:-.025em;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav.jump{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter)}
+nav.jump::-webkit-scrollbar{display:none}
+nav.jump a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:32px;padding:0 13px;border-radius:999px;border:1px solid var(--border);
+  background:var(--surface);color:var(--text-2);text-decoration:none;font:500 13.5px/1 var(--sans);white-space:nowrap;transition:border-color .15s,color .15s}
+nav.jump a:hover{border-color:var(--border-strong);color:var(--text)}
+nav.jump a[aria-current="true"]{border-color:var(--accent);background:var(--accent-tint);color:var(--accent)}
+nav.jump a[aria-current="true"]:hover{border-color:var(--accent-hover);color:var(--accent-hover)}
+@media(min-width:720px){
+  .bar{flex-direction:row;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+  .brand{gap:14px}
+  .brand .logo{width:60px;height:60px}
+  h1{font-size:24px}
+  nav.jump{margin:0;padding:0;overflow:visible}
+  nav.jump a{min-height:34px;font-size:14px}
+}
+
+/* Intro line under the bar (scrolls away) */
+.intro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+.intro-lead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;min-width:0}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:600 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.date{font:500 13px/1.4 var(--mono);color:var(--text-2)}
+
+/* Sections: editorial breaks, no boxes */
+section{margin-top:56px;scroll-margin-top:calc(var(--bar-h) + env(safe-area-inset-top) + var(--section-head-gap))}
+.intro+.layout>:first-child>section:first-child{margin-top:28px}
+h2{display:flex;align-items:baseline;gap:12px;margin:0;padding-top:16px;border-top:3px solid var(--text);
+  font:800 30px/1.1 var(--head);letter-spacing:-.025em;color:var(--text)}
+@media(min-width:720px){h2{font-size:34px}}
+h2 .count{margin-left:auto;font:500 12.5px/1 var(--mono);color:var(--text-2);letter-spacing:0}
+
+/* Story feed: one column, hairline dividers, no card boxes */
+.grid{display:block}
+.card{padding:28px 0 30px}
+.card+.card{border-top:1px solid var(--border)}
+.card h3{margin:12px 0 10px;font:700 clamp(21px,3.4vw,25px)/1.25 var(--head);letter-spacing:-.018em;color:var(--text);text-wrap:balance}
+.card p{margin:0;color:var(--text-2);font-size:16.5px;line-height:1.68}
+
+/* Platform chips: flat tags, coloured dot + coloured text on a faint tint */
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{--c:var(--text-3);display:inline-flex;align-items:center;gap:6px;padding:3px 8px;border-radius:6px;
+  font:600 11.5px/1.5 var(--sans);letter-spacing:.02em;color:var(--c);
+  background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 26%,transparent)}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.chip-ps{--c:var(--ps)}
+.chip-nin{--c:var(--nin)}
+.chip-xbox{--c:var(--xbox)}
+.chip-pc{--c:var(--pc)}
+.chip-game{--c:var(--text-2);background:transparent;border-color:var(--border-strong)}
+.chip-game::before{display:none}
+
+/* Sources: quiet meta row */
+.sources{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;margin-top:14px}
+.src-label{font:500 11.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--text-2)}
+a.src{display:inline-flex;align-items:center;min-height:32px;color:var(--text-2);text-decoration:none;font:500 14px/1.2 var(--sans)}
+a.src span{color:var(--text-3)}
+a.src:hover{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+a.src:hover span{color:var(--text-2)}
+
+/* Releases: unboxed list, hairline rows */
+ul.releases{list-style:none;margin:0;padding:0}
+.release{display:flex;gap:20px;align-items:flex-start;padding:18px 0}
+.release+.release{border-top:1px solid var(--border)}
+.rel-date{flex:0 0 64px;padding-top:1px;white-space:nowrap}
+.rel-date .d{display:block;font:700 20px/1.05 var(--head);letter-spacing:-.02em;color:var(--text)}
+.rel-date .m{display:block;margin-top:5px;font:500 11.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--text-2)}
+.rel-date.now .d,.rel-date.now .m{color:var(--accent)}
+.rel-body h3{margin:0 0 4px;font:600 18px/1.3 var(--head);letter-spacing:-.01em;color:var(--text)}
+.rel-note{margin:0 0 8px;color:var(--text-3);font-size:15px}
+.full-list{display:inline-block;margin-top:14px;color:var(--accent);font:600 14px/1.4 var(--sans);text-decoration:none}
+.full-list:hover{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px}
+
+/* Footer */
+footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--border-strong);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px}
+.sign{margin-top:0;text-align:center;color:var(--accent);font:500 13px/1.5 var(--mono)}
+
+/* X link */
+.x-link{display:inline-flex;align-items:center;gap:6px}
+.footer-x{display:flex}
+.footer-x a{display:inline-flex;align-items:center;gap:6px;color:var(--text);font:500 14px/1.4 var(--sans);text-decoration:none}
+.footer-x a:hover{color:var(--accent-hover);text-decoration:underline;text-underline-offset:3px}
+
+/* Edition views sparkline in sub-header (baked in at build time) */
+.edition-views{display:flex;align-items:center;gap:8px;margin:0;padding:4px 0;
+  font:500 12.5px/1.3 var(--sans);color:var(--text-2);flex:0 0 auto;min-height:28px}
+.edition-views-muted{color:var(--text-3);font-size:12.5px}
+.views-num{font:500 13px/1 var(--mono);color:var(--text)}
+.views-word{white-space:nowrap;letter-spacing:.02em}
+.views-spark{display:block;flex:0 0 auto;opacity:.88;overflow:visible}
+.views-line{stroke:var(--accent);fill:none;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.views-stop-top{stop-color:var(--accent-tint)}
+.views-stop-bottom{stop-color:var(--accent-tint);stop-opacity:0}
+@media(max-width:479px){
+  .intro{align-items:flex-start;row-gap:4px}
+  .intro>.edition-views{flex:1 1 100%;flex-wrap:nowrap;align-items:center;gap:10px;min-width:0;
+    min-height:28px;padding:2px 0}
+  .intro>.edition-views .views-num,.intro>.edition-views .views-word{flex:0 0 auto}
+  .intro>.edition-views .views-spark{flex:1 1 auto;width:auto;min-width:0;height:28px;max-width:none;
+    overflow:hidden}}
+
+/* Muted visitors label (shared helper) */
+.archive-card-meta{flex:0 0 auto;font:500 12px/1.35 var(--sans);color:var(--text-3);text-align:right;max-width:min(220px,42vw)}
+.archive-card-meta-muted{opacity:.85}
+
+/* Wide screens: main feed + sticky "Out this week" sidebar (phones and tablets keep the single column above) */
+@media(min-width:1000px){
+  :root{--max:1200px;--gutter:40px;--side:300px;--col-gap:56px;--section-head-gap:28px}
+  .layout.has-side{display:grid;grid-template-columns:minmax(0,1fr) var(--side);column-gap:var(--col-gap);align-items:start;margin-top:36px}
+  .layout.has-side>*>section:first-child,.intro+.layout.has-side>*>section:first-child{margin-top:0}
+  .layout.has-side>.side{grid-column:2;grid-row:1/span 2}
+  .layout.has-side>footer{grid-column:1;grid-row:2}
+  .side{position:sticky;top:calc(var(--bar-h) + env(safe-area-inset-top) + var(--section-head-gap));
+    max-height:calc(100vh - var(--bar-h) - env(safe-area-inset-top) - var(--section-head-gap) - 80px);overflow-y:auto;overscroll-behavior:contain;
+    scrollbar-width:thin;scrollbar-color:var(--border-strong) transparent;padding:0 6px 44px 0;margin-right:-6px;
+    -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 56px),transparent)}
+  .side::-webkit-scrollbar{width:6px}
+  .side::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:3px}
+  h2{font-size:36px}
+  .side h2{font-size:30px}
+  nav.jump a.jump-side{display:none}
+  .side .release{gap:14px;padding:14px 0}
+  .side .rel-date{flex-basis:52px}
+  .side .rel-date .d{font-size:18px}
+  .side .rel-body h3{font-size:15.5px;line-height:1.35}
+  .side .rel-note{font-size:13.5px;margin-bottom:6px}
+  .side .full-list{margin:10px 0 4px}
+  .feed .card p,.feed .card .sources{max-width:38em}
+}
+@media(min-width:1440px){
+  :root{--max:1280px;--gutter:48px;--side:360px;--col-gap:80px;--bar-h:93px}
+  h1{font-size:26px}
+  .brand .logo{width:64px;height:64px}
+  section{margin-top:64px}
+  h2{font-size:40px}
+  .side h2{font-size:32px}
+  .card{padding:32px 0 34px}
+  .card h3{font-size:28px}
+  .card p{font-size:17.5px;line-height:1.7}
+  .side .rel-body h3{font-size:16px}
+}
+@media(min-width:1680px){
+  :root{--max:1560px;--gutter:56px;--side:420px;--col-gap:96px}
+  .card p{font-size:18px}
+  .feed .card p,.feed .card .sources{max-width:40em}
+}
+
+/* Archive KPI strip: three equal tiles */
+.archive-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+@media(min-width:720px){.archive-kpis{gap:16px;margin-top:28px}}
+.archive-kpi{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0;padding:14px 12px;background:var(--surface);
+  border:1px solid var(--border);border-radius:12px}
+@media(min-width:720px){.archive-kpi{padding:20px 20px 18px}}
+.archive-kpi-label{font:600 10.5px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--text-2)}
+@media(min-width:720px){.archive-kpi-label{font-size:11px}}
+.archive-kpi-value{font:700 clamp(22px,6vw,44px)/1 var(--mono);color:var(--text);font-variant-numeric:tabular-nums}
+.archive-kpi.is-hero .archive-kpi-value{color:var(--accent)}
+
+/* Archive edition grid: X post image per edition, text tile when there is none */
+.archive-year-section+.archive-year-section{margin-top:48px}
+.archive-grid{list-style:none;padding:0;display:grid;grid-template-columns:1fr;gap:14px;margin:24px 0 0}
+@media(min-width:560px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(min-width:1000px){.archive-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+.ed-tile{display:block;position:relative;aspect-ratio:1200/675;overflow:hidden;border-radius:12px;
+  background:var(--surface);border:1px solid var(--border);color:inherit;text-decoration:none;
+  transition:border-color .15s,box-shadow .15s,transform .15s}
+.ed-tile:hover{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent);transform:translateY(-2px)}
+a.ed-tile:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:12px}
+.ed-tile img{display:block;width:100%;height:100%;object-fit:cover}
+.ed-tile-text{display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:18px 18px 16px;
+  background:linear-gradient(135deg,var(--surface-2),var(--surface))}
+.ed-tile-title{margin:0;font:800 clamp(22px,3vw,28px)/1.1 var(--head);letter-spacing:-.025em;color:var(--text)}
+.ed-tile-date{margin-top:6px;font:500 12.5px/1.3 var(--mono);color:var(--text-3)}
+.ed-tile-stats{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 12.5px/1.3 var(--mono);color:var(--text-2)}
+.ed-tile-stats b{font-weight:600;color:var(--text)}
+@media(prefers-reduced-motion:reduce){.ed-tile{transition:none}.ed-tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="masthead">
+<div class="bar">
+<a class="brand" href="/" aria-label="Loot's Gaming Roundup, home"><img class="logo" src="brand/logo-mascot-256.png" alt="Loot" width="64" height="64"><h1>Loot's Gaming Roundup</h1></a>
+<nav class="jump" aria-label="Sections"><a href="#your-games">Your games</a><a href="#industry">Industry</a><a class="jump-side" href="#out-this-week">Out this week</a><a href="/archive.html">Archive</a><a class="x-link" href="https://x.com/LootRoundup" target="_blank" rel="noopener noreferrer" aria-label="Loot on X (opens in a new tab)"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></nav>
+</div>
+</header>
+<div class="wrap" id="top">
+<div class="intro"><div class="intro-lead"><div class="kicker"><span class="dot"></span>Daily gaming news</div><div class="date">Monday 7 December 2026</div></div><p class="edition-views edition-views-muted">Visitors not recorded</p></div>
+<div class="layout has-side"><main class="feed"><section id="your-games"><h2>Your games<span class="count">11 stories</span></h2><div class="grid"><article class="card"><div class="chips"><span class="chip chip-nin">Switch 2</span><span class="chip chip-game">RPG</span></div><h3>🛡️ Fire Emblem: Fortune&#x27;s Weave&#x27;s second DLC wave brings three playable gods on 16 December</h3><p>Expansion Pass Wave 2: Godly Aid lets you recruit Aurora, Smyrnos and Jurah in Part III: Salvation for the fight against the demon god Balor, each unlocked through their own temple quest in Dagsion. The gods don&#x27;t level up or change class, but they hit with divine power. The same day, a free 1.2.0 update for everyone adds Anna as a recruit (clear the Golden Secret paralogue and buy out her Secret Shop) plus four animal-ear accessories from a Fire Emblem Shadows collab.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16" target="_blank" rel="noopener noreferrer">Gematsu<span aria-hidden="true"> ↗</span></a><a class="src" href="https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week" target="_blank" rel="noopener noreferrer">Nintendo Life<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div><h3>📜 Bethesda flew a fan with cancer to Maryland to play The Elder Scrolls 6: Sentinel early</h3><p>A month ago, Redditor kingvince1512 wrote that he has Ewing sarcoma and feared he wouldn&#x27;t live to see Sentinel. Bethesda flew him and his wife to the studio, where he toured it, met Todd Howard and the team, and played an early build. His verdict: &#x27;It was AMAZING&#x27;, and every feature he asked about was &#x27;already planned to be in it or in it&#x27;.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a><a class="src" href="https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch" target="_blank" rel="noopener noreferrer">IGN<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-pc">PC</span><span class="chip chip-game">Survival</span></div><h3>🐸 Subnautica 2&#x27;s Tar Trek update turns your sub into a climbing mech</h3><p>The new Tar Delta biome is full of tar-spitting serpents, Great Jaw farms and a Collector Leviathan nest. The star is the FROG Chassis, which turns the Tadpole submersible into an underwater mech that can boost and climb as you hunt for parts to repair a reactor. PC Gamer calls it the early access game&#x27;s scariest and smartest chapter so far.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-xbox">Xbox</span><span class="chip chip-game">Survival</span></div><h3>🌌 No Man&#x27;s Sky has FSR 4 working on Xbox, alongside 120Hz and VRR</h3><p>Hello Games engine programmer Martin Griffiths says he&#x27;s &#x27;got it working&#x27;, but the team wants to ship it with 120Hz and VRR support, which PS5 already has, and will take time to balance quality and performance across Series X and S. There&#x27;s no date yet.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.purexbox.com/news/2026/12/amd-fsr-4-is-coming-to-no-mans-sky-on-xbox-plus-two-other-features" target="_blank" rel="noopener noreferrer">Pure Xbox<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div><h3>🏚️ Silver Palace shows off House of Greed, its Resident Evil-inspired multiplayer mode</h3><p>The free Victorian open-world RPG launches on PS5 on 14 December, and House of Greed follows in a later free update. The trailer hints at third-person shooting mixed with social deduction, with players fighting doppelgängers.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5" target="_blank" rel="noopener noreferrer">Push Square<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div><h3>🎮 BioShock, Schedule I and The Precinct lead this week&#x27;s expected Game Pass drops</h3><p>Pure Xbox expects seven games from 8 to 11 December: The Grinch 2 and The Precinct on 8 December, There Are No Ghosts at the Grand in Game Preview on 9 December, then all three BioShock games and Schedule I on 10 December. The BioShock trio briefly appeared in the app&#x27;s Coming Soon list before being pulled, so they aren&#x27;t locked in.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.purexbox.com/news/2026/12/seven-games-expected-to-join-xbox-game-pass-over-the-next-few-days" target="_blank" rel="noopener noreferrer">Pure Xbox<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div><h3>🐉 Ed Boon says the next Mortal Kombat isn&#x27;t a reboot, but it might not be MK1&#x27;s sequel either</h3><p>After his first post drew 2.1 million views and lots of guessing, Boon clarified that &#x27;not another reboot&#x27; could mean continuing MK1&#x27;s timeline, returning to MK11&#x27;s, an &#x27;MK vs ??&#x27; spin-off, or even a remake or remaster.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors" target="_blank" rel="noopener noreferrer">IGN<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div><h3>🏆 Keighley&#x27;s Game Awards hype trailer is all about family and love</h3><p>There are no teases in it, just a look back at the year, with Game of the Year nominees GTA 6 and Phantom Blade Zero, set to music from Mumford &amp; Sons and Gracie Abrams. The show airs on Thursday, 10 December.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer" target="_blank" rel="noopener noreferrer">Push Square<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span></div><h3>🎙️ Stephen Root recorded 15,000 lines for GTA 6&#x27;s Brian</h3><p>The Barry and Widow&#x27;s Bay actor plays Jason&#x27;s boss and landlord Brian Heder. Asked on The Today Show how he handles all the ways a story can play out, Root answered: &#x27;15,000 lines of ADR&#x27;, covering incidental chats in bars, on the phone and during missions.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div><h3>🐭 Mouse: P.I. for Hire&#x27;s prequel DLC The Invincible Trio lands on 10 February</h3><p>Set in 1917, it follows three war buddies who must break into Fort Gertrude and steal enemy intel, with new weapons and power-ups. It&#x27;s $12.99 on all platforms.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027" target="_blank" rel="noopener noreferrer">Nintendo Life<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-pc">PC</span></div><h3>🃏 Arkham Horror: The Card Game is getting a faithful digital edition in 2027</h3><p>It promises to implement the co-op tabletop game &#x27;card for card and ruling for ruling&#x27; for one to four players online, launching with the Revised Core Set and The Dunwich Legacy. More expansions may follow as DLC, and you can wishlist it on Steam now.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a></div></article></div></section><section id="industry"><h2>Industry<span class="count">3 stories</span></h2><div class="grid"><article class="card"><div class="chips"><span class="chip chip-game">Industry</span><span class="chip chip-pc">PC</span></div><h3>GTA 6 gave Steam its first-ever weaker November than the year before</h3><p>Alinea&#x27;s data shows the console-only GTA 6 dented Steam&#x27;s revenue in what&#x27;s usually a big release month. Steam is still on track for its best year: by the end of November it had made $19.86 billion, nearly matching 2025&#x27;s $19.93 billion. The flood continues too, with 11,127 new Steam releases in November (including demos and DLC), after a record 11,950 in October, and 83% of them never reached 10 concurrent players.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-game">Industry</span><span class="chip chip-pc">PC</span></div><h3>Tabletop Simulator&#x27;s creator says the 2.0 update has &#x27;zero AI assets&#x27;</h3><p>After the 2.0 public beta&#x27;s new interface sparked accusations of AI use on Steam, creator Jason Henry (Knils) said on Reddit that &#x27;everything you see, touch and play with was made by talented human hands&#x27;. The update does let players connect their own AI assistant through CLI and MCP support to help build mods, which may be where the suspicion started.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/" target="_blank" rel="noopener noreferrer">PC Gamer<span aria-hidden="true"> ↗</span></a></div></article><article class="card"><div class="chips"><span class="chip chip-game">Industry</span><span class="chip chip-xbox">Xbox</span></div><h3>Halo co-creator Marcus Lehto offers to help Methodical Games with the series</h3><p>Activision, which took over Halo in September, bought Methodical last week to lead the franchise. Lehto, now a consultant, congratulated the team on X and said: &#x27;If my experience can help along the way, I&#x27;d welcome the conversation.&#x27; There&#x27;s no sign that anyone has called him yet.</p><div class="sources"><span class="src-label">Source</span><a class="src" href="https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter" target="_blank" rel="noopener noreferrer">IGN<span aria-hidden="true"> ↗</span></a></div></article></div></section></main><aside class="side" aria-label="Out this week"><section id="out-this-week"><h2>Out this week</h2><ul class="releases"><li class="release"><div class="rel-date"><span class="d">7</span><span class="m">Dec</span></div><div class="rel-body"><h3>Mouse Work</h3><p class="rel-note">Nitrome party game</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">7</span><span class="m">Dec</span></div><div class="rel-body"><h3>Coral Island</h3><p class="rel-note">Switch 2 version plus 1.4 update</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">8</span><span class="m">Dec</span></div><div class="rel-body"><h3>Marathon: Symbiosis</h3><p class="rel-note">PvE and deathmatch modes</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">8</span><span class="m">Dec</span></div><div class="rel-body"><h3>Pokémon Champions × Pokémon GO</h3><p class="rel-note">Collab runs until 18 Dec</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Switch</span><span class="chip chip-nin">Pokémon</span><span class="chip chip-game">Mobile</span></div></div></li><li class="release"><div class="rel-date"><span class="d">8</span><span class="m">Dec</span></div><div class="rel-body"><h3>RuneScape: Dragonwilds Luminance</h3><p class="rel-note">Elves and a Prayer skill</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-game">Survival</span></div></div></li><li class="release"><div class="rel-date"><span class="d">8</span><span class="m">Dec</span></div><div class="rel-body"><h3>ARC Raiders: Ceasefire</h3><p class="rel-note">PvE returns as a map condition</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">9</span><span class="m">Dec</span></div><div class="rel-body"><h3>Pokémon Pokopia: Dazzling Decorations</h3><p class="rel-note">Expansion Pass Part 2, plus free 3.0.0 update</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Pokémon</span></div></div></li><li class="release"><div class="rel-date"><span class="d">9</span><span class="m">Dec</span></div><div class="rel-body"><h3>Warframe: Tau</h3><p class="rel-note">Second solar system</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Dec</span></div><div class="rel-body"><h3>Professor Layton and the New World of Steam</h3><p class="rel-note">PS5 pre-orders open</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Dec</span></div><div class="rel-body"><h3>The Game Awards 2026</h3><p class="rel-note">Fan voting closes 9 Dec</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Dec</span></div><div class="rel-body"><h3>8BitDo GC Bluetooth Gamepad</h3><p class="rel-note">GameCube-style pad</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Switch</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Dec</span></div><div class="rel-body"><h3>Attack on Titan 3</h3><p class="rel-note">Full launch</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Dec</span></div><div class="rel-body"><h3>Gran Turismo 7 December update</h3><p class="rel-note">Family Mode, Autumn Ring, seven cars</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">11</span><span class="m">Dec</span></div><div class="rel-body"><h3>Hollow Knight: Silksong: Sea of Sorrow</h3><p class="rel-note">Free expansion</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Switch</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">11</span><span class="m">Dec</span></div><div class="rel-body"><h3>Path of Exile 2 1.0</h3><p class="rel-note">Leaves Early Access, free-to-play</p><div class=chips><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">14</span><span class="m">Dec</span></div><div class="rel-body"><h3>Nubby&#x27;s Number Factory</h3><p class="rel-note">Joins Game Pass</p><div class=chips><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">14</span><span class="m">Dec</span></div><div class="rel-body"><h3>Silver Palace</h3><p class="rel-note">Free-to-play detective RPG</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span><span class="chip chip-game">Mobile</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">15</span><span class="m">Dec</span></div><div class="rel-body"><h3>Yooka-Laylee and the Impossible Lair: Definitive Edition</h3><p class="rel-note">Free upgrade for owners</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">15</span><span class="m">Dec</span></div><div class="rel-body"><h3>PS Plus Extra departures</h3><p class="rel-note">Granblue Fantasy: Relink and Somerville leave</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">15</span><span class="m">Dec</span></div><div class="rel-body"><h3>Palworld v1.1 &#x27;Side by Side&#x27;</h3><p class="rel-note">Recruit tower bosses</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span><span class="chip chip-game">Survival</span></div></div></li><li class="release"><div class="rel-date"><span class="d">15</span><span class="m">Dec</span></div><div class="rel-body"><h3>Sanitarium Enhanced</h3><p class="rel-note">Switch shortly after</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">16</span><span class="m">Dec</span></div><div class="rel-body"><h3>Pokémon TCG Pocket: Legend of the Silver Ocean</h3><p class="rel-note">Lugia ex expansion, 03:00 SAST</p><div class=chips><span class="chip chip-nin">Pokémon</span><span class="chip chip-game">Mobile</span></div></div></li><li class="release"><div class="rel-date"><span class="d">16</span><span class="m">Dec</span></div><div class="rel-body"><h3>Genshin Impact 7.3 &#x27;The World She Loves&#x27;</h3><p class="rel-note">Anastasya and Danica playable</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">16</span><span class="m">Dec</span></div><div class="rel-body"><h3>Fire Emblem: Fortune&#x27;s Weave Wave 2: Godly Aid</h3><p class="rel-note">Three playable gods, plus free 1.2.0 update</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">17</span><span class="m">Dec</span></div><div class="rel-body"><h3>Fatal Fury: City of the Wolves: Reina</h3><p class="rel-note">Tekken guest fighter</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">17</span><span class="m">Dec</span></div><div class="rel-body"><h3>Nioh 3: Bloody Insurrection</h3><p class="rel-note">Second DLC</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">18</span><span class="m">Dec</span></div><div class="rel-body"><h3>Fate/Extra Record demo</h3><p class="rel-note">Progress carries over</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">18</span><span class="m">Dec</span></div><div class="rel-body"><h3>Refurbished PS5s ship (US)</h3><p class="rel-note">Pre-order on PS Direct</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">22</span><span class="m">Dec</span></div><div class="rel-body"><h3>Demon Turf: Switch 2 Edition</h3><p class="rel-note">75% off for Switch 1 owners</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">24</span><span class="m">Dec</span></div><div class="rel-body"><h3>Hitman: The Mutiny</h3><p class="rel-note">Free Lenny Kravitz Elusive Target ends</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">25</span><span class="m">Dec</span></div><div class="rel-body"><h3>Where Winds Meet: Jiangnan</h3><p class="rel-note">Largest expansion yet</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">31</span><span class="m">Dec</span></div><div class="rel-body"><h3>Power Rangers: Battle for the Grid</h3><p class="rel-note">Online services end</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">20</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Marvel&#x27;s Iron Man Direct</h3><p class="rel-note">YouTube and Disney+</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">21</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>HARK THE GHOUL</h3><p class="rel-note">Dungeon crawler</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Switch</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">21</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Demon Tides</h3><p class="rel-note">Demon Turf sequel</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Switch</span></div></div></li><li class="release"><div class="rel-date"><span class="d">21</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Panzer Dragoon II Zwei: Remake</h3><p class="rel-note">$24.99, now on Switch 2</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">21</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Broken Sword: The Smoking Mirror</h3><p class="rel-note">Remastered sequel</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">28</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Metroid Ravenous</h3><p class="rel-note">New 2D Metroid</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">28</span><span class="m">Jan 2027</span></div><div class="rel-body"><h3>Nioh 3 Complete Edition</h3><p class="rel-note">Adds Xbox Series X|S</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">4</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>PS5 Prism Collection</h3><p class="rel-note">See-through DualSense</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">4</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>Metro 2039</h3><p class="rel-note">Gone gold</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">4</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>Romancing SaGa 3: Destinies United</h3><p class="rel-note">Moved up from 16 Feb</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">10</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>Mouse: P.I. for Hire – The Invincible Trio</h3><p class="rel-note">Prequel DLC, $12.99</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">12</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>Tomb Raider: Legacy of Atlantis</h3><p class="rel-note">Multiplat incl Switch 2</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">18</span><span class="m">Feb 2027</span></div><div class="rel-body"><h3>Persona 4 Revival</h3><p class="rel-note">Switch 2 follows on 20 May</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">2</span><span class="m">Mar 2027</span></div><div class="rel-body"><h3>State of Decay 3</h3><p class="rel-note">PC early access, consoles later</p><div class=chips><span class="chip chip-pc">PC</span><span class="chip chip-game">Survival</span></div></div></li><li class="release"><div class="rel-date"><span class="d">4</span><span class="m">Mar 2027</span></div><div class="rel-body"><h3>Kirby and the World Beyond</h3><p class="rel-note">Plus Joy-Con 2 Kirby Edition</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">4</span><span class="m">Mar 2027</span></div><div class="rel-body"><h3>Cassette Beasts 2002</h3><p class="rel-note">Creature-collector RPG</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">11</span><span class="m">Mar 2027</span></div><div class="rel-body"><h3>The Talos Principle III</h3><p class="rel-note">Adds Xbox Series</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">Early</span><span class="m">2027</span></div><div class="rel-body"><h3>Star Wars: Galactic Racer Free Play</h3><p class="rel-note">Adds split-screen</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">2</span><span class="m">Apr 2027</span></div><div class="rel-body"><h3>Sea of Stars: Sunset Edition</h3><p class="rel-note">Switch 2 physical, all DLC</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">7</span><span class="m">Apr 2027</span></div><div class="rel-body"><h3>Exodus</h3><p class="rel-note">PC specs revealed</p><div class=chips><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">8</span><span class="m">Apr 2027</span></div><div class="rel-body"><h3>Final Fantasy VII Revelation</h3><p class="rel-note">Switch 2 day-one among others</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">22</span><span class="m">Apr 2027</span></div><div class="rel-body"><h3>Kitaria Fables 2</h3><p class="rel-note">Farming action RPG with co-op</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">13</span><span class="m">May 2027</span></div><div class="rel-body"><h3>The Eminence in Shadow: Phantom Echoes</h3><p class="rel-note">Roguelite spin-off</p><div class=chips><span class="chip chip-nin">Switch 2</span></div></div></li><li class="release"><div class="rel-date"><span class="d">20</span><span class="m">May 2027</span></div><div class="rel-body"><h3>God of War Laufey</h3><p class="rel-note">Delayed from 16 Feb</p><div class=chips><span class="chip chip-ps">PS5</span></div></div></li><li class="release"><div class="rel-date"><span class="d">May</span><span class="m">2027</span></div><div class="rel-body"><h3>Guild Saga: Vanished Worlds</h3><p class="rel-note">Tactical RPG</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-game">RPG</span></div></div></li><li class="release"><div class="rel-date"><span class="d">Spring</span><span class="m">2027</span></div><div class="rel-body"><h3>Prison Architect 2</h3><p class="rel-note">Back with a new developer</p><div class=chips><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">Spring</span><span class="m">2027</span></div><div class="rel-body"><h3>Everbloom</h3><p class="rel-note">Adds PS5 and Xbox, on Game Pass</p><div class=chips><span class="chip chip-ps">PS5</span><span class="chip chip-xbox">Xbox</span><span class="chip chip-nin">Switch 2</span><span class="chip chip-pc">PC</span></div></div></li><li class="release"><div class="rel-date"><span class="d">2027</span><span class="m"></span></div><div class="rel-body"><h3>Pokémon Winds / Waves</h3><p class="rel-note">Crucial Switch 2 release, per Nintendo</p><div class=chips><span class="chip chip-nin">Switch 2</span><span class="chip chip-nin">Pokémon</span></div></div></li></ul></section></aside><footer><div class="sign">Compiled by Loot</div><div class="footer-x"><a href="https://x.com/LootRoundup" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Follow @LootRoundup</span></a></div></footer></div>
+</div>
+<script>
+(function(){
+  var header=document.querySelector('header.masthead');
+  // Keep --bar-h equal to the real masthead height so anchors and the sticky sidebar clear it.
+  function syncBar(){document.documentElement.style.setProperty('--bar-h',header.offsetHeight+'px');}
+  syncBar();
+  if('ResizeObserver' in window)new ResizeObserver(syncBar).observe(header);
+  else window.addEventListener('resize',syncBar);
+  if(!('IntersectionObserver' in window))return;
+  var links=[].slice.call(document.querySelectorAll('nav.jump a[href^="#"]'));
+  var footer=document.querySelector('footer');
+  var wide=window.matchMedia('(min-width:1000px)');
+  var hasSide=!!document.querySelector('.layout.has-side');
+  var observers=[],current=null;
+  function setActive(id){
+    if(id===current)return;
+    current=id;
+    links.forEach(function(a){
+      if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  function spied(){
+    return links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));})
+      .filter(function(s){return s&&!(hasSide&&wide.matches&&s.closest('.side'));});
+  }
+  function line(){return header.getBoundingClientRect().bottom+16;}
+  function update(){
+    var secs=spied(),y=line(),id=null;
+    secs.forEach(function(s){if(s.getBoundingClientRect().top<=y)id=s.id;});
+    var atEnd=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2;
+    if(atEnd&&secs.length&&secs[secs.length-1].getBoundingClientRect().top<window.innerHeight)id=secs[secs.length-1].id;
+    setActive(id);
+  }
+  function observe(){
+    observers.forEach(function(o){o.disconnect();});
+    var top=Math.round(line());
+    var bottom=Math.max(0,window.innerHeight-top-1);
+    var spy=new IntersectionObserver(update,{rootMargin:'-'+top+'px 0px -'+bottom+'px 0px'});
+    spied().forEach(function(s){spy.observe(s);});
+    observers=[spy];
+    if(footer){
+      var end=new IntersectionObserver(update,{threshold:[0,1]});
+      end.observe(footer);
+      observers.push(end);
+    }
+    update();
+  }
+  var t;
+  window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(observe,150);});
+  observe();
+})();
+</script>
+</body>
+</html>
